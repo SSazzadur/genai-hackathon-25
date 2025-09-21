@@ -1,0 +1,16 @@
+[project]
+name = "travel-ai-agents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anyio>=4.10.0",
+    "crewai>=0.177.0",
+    "crewai-tools>=0.69.0",
+    "fastapi>=0.116.1",
+    "orjson>=3.11.3",
+    "pydantic>=2.11.7",
+    "python-dotenv>=1.1.1",
+    "uvicorn[standard]>=0.35.0",
+]

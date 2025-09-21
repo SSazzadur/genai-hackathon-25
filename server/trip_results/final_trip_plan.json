@@ -1,0 +1,354 @@
+{
+  "trip_planner_result": {
+    "traveler_info": {
+      "name": "Kukil",
+      "preferences": [
+        "heritage",
+        "food"
+      ],
+      "budget": 45000,
+      "currency": "INR"
+    },
+    "trip_summary": {
+      "title": "Kukil's Heritage & Food Adventure",
+      "description": "A perfect blend of heritage, food across Jaipur, Delhi",
+      "total_days": 6,
+      "cities": [
+        "Jaipur",
+        "Delhi"
+      ],
+      "themes": [
+        "heritage",
+        "food"
+      ],
+      "estimated_total": 11100,
+      "highlights": [
+        "Amber Fort exploration",
+        "City Palace visit",
+        "Red Fort tour",
+        "Old Delhi food walk"
+      ]
+    },
+    "days": [
+      {
+        "date": "2025-10-21",
+        "city": "Jaipur",
+        "weather_condition": "sunny",
+        "a_plan": [],
+        "b_plan_weather": [],
+        "daily_cost": 0,
+        "highlights": [
+          "Palace exploration",
+          "Local market visit",
+          "Traditional cuisine"
+        ],
+        "local_tips": [
+          "Start early to avoid crowds at popular monuments",
+          "Carry water and wear comfortable walking shoes",
+          "Negotiate prices at local markets",
+          "Dress modestly when visiting palaces"
+        ]
+      },
+      {
+        "date": "2025-10-23",
+        "city": "Delhi",
+        "weather_condition": "sunny",
+        "a_plan": [],
+        "b_plan_weather": [],
+        "daily_cost": 0,
+        "highlights": [
+          "Historical monuments",
+          "Street food tour",
+          "Cultural sites"
+        ],
+        "local_tips": [
+          "Use metro for efficient city travel",
+          "Try street food from established vendors",
+          "Keep copies of important documents",
+          "Be cautious of traffic when walking"
+        ]
+      }
+    ],
+    "accommodations": [
+      {
+        "name": "Alsisar Haveli",
+        "city": "Jaipur",
+        "type": "Heritage Hotel",
+        "price_per_night": 3000,
+        "amenities": [
+          "Free WiFi",
+          "24/7 Reception",
+          "Traditional Architecture",
+          "Cultural Performances",
+          "Room Service"
+        ],
+        "rating": 4.6,
+        "description": "Heritage property in Jaipur"
+      },
+      {
+        "name": "Hilton Jaipur",
+        "city": "Jaipur",
+        "type": "Hotel",
+        "price_per_night": 3000,
+        "amenities": [
+          "Free WiFi",
+          "24/7 Reception",
+          "Business Center",
+          "Meeting Rooms",
+          "Room Service"
+        ],
+        "rating": 4.6,
+        "description": "Comfortable accommodation in Jaipur"
+      },
+      {
+        "name": "The Park New Delhi",
+        "city": "Delhi",
+        "type": "Hotel",
+        "price_per_night": 3000,
+        "amenities": [
+          "Free WiFi",
+          "24/7 Reception",
+          "Room Service"
+        ],
+        "rating": 4.6,
+        "description": "Comfortable accommodation in Delhi"
+      },
+      {
+        "name": "Taj Palace",
+        "city": "Delhi",
+        "type": "Luxury Hotel",
+        "price_per_night": 5000,
+        "amenities": [
+          "Free WiFi",
+          "24/7 Reception",
+          "Spa Services",
+          "Fine Dining Restaurant",
+          "Concierge Service",
+          "Room Service"
+        ],
+        "rating": 5.0,
+        "description": "Comfortable accommodation in Delhi"
+      }
+    ],
+    "transportation": [
+      {
+        "type": "Express Train",
+        "from": "Jaipur",
+        "to": "Delhi",
+        "departure": "14:30",
+        "arrival": "19:00",
+        "cost": 1200,
+        "duration": "4h 30m",
+        "provider": "Indian Railways"
+      }
+    ],
+    "budget_breakdown": [
+      {
+        "category": "Accommodation",
+        "amount": 15749,
+        "percentage": 35.0
+      },
+      {
+        "category": "Food & Dining",
+        "amount": 11250,
+        "percentage": 25.0
+      },
+      {
+        "category": "Activities & Attractions",
+        "amount": 9000,
+        "percentage": 20.0
+      },
+      {
+        "category": "Transportation",
+        "amount": 6750,
+        "percentage": 15.0
+      },
+      {
+        "category": "Shopping & Miscellaneous",
+        "amount": 2250,
+        "percentage": 5.0
+      }
+    ],
+    "travel_tips": [
+      {
+        "category": "Safety",
+        "tips": [
+          "Keep copies of important documents",
+          "Use registered taxi services",
+          "Avoid displaying expensive items publicly",
+          "Stay in well-lit areas at night"
+        ]
+      },
+      {
+        "category": "Cultural",
+        "tips": [
+          "Dress modestly when visiting religious sites",
+          "Remove shoes before entering temples",
+          "Ask permission before photographing people",
+          "Respect local customs and traditions"
+        ]
+      },
+      {
+        "category": "Budget",
+        "tips": [
+          "Negotiate prices at markets",
+          "Eat at local restaurants for authentic experience",
+          "Book monument tickets online to avoid queues",
+          "Use public transport when possible"
+        ]
+      }
+    ],
+    "packing_list": [
+      "Comfortable walking shoes",
+      "Sunscreen and sunhat",
+      "Light cotton clothing",
+      "Camera with extra batteries",
+      "Reusable water bottle",
+      "First aid kit",
+      "Portable charger",
+      "Cash in small denominations",
+      "Travel adapter",
+      "Insect repellent",
+      "Hand sanitizer",
+      "Umbrella or raincoat"
+    ],
+    "local_cuisine": [
+      {
+        "city": "Jaipur",
+        "must_try": [
+          "Dal Baati Churma",
+          "Laal Maas",
+          "Ghewar",
+          "Pyaaz Kachori"
+        ],
+        "restaurants": [
+          {
+            "name": "Chokhi Dhani",
+            "specialty": "Traditional Rajasthani Thali",
+            "price_range": "₹800-1200"
+          },
+          {
+            "name": "LMB (Laxmi Misthan Bhandar)",
+            "specialty": "Rajasthani Sweets & Snacks",
+            "price_range": "₹200-400"
+          }
+        ]
+      },
+      {
+        "city": "Delhi",
+        "must_try": [
+          "Chole Bhature",
+          "Paranthas",
+          "Kebabs",
+          "Kulfi"
+        ],
+        "restaurants": [
+          {
+            "name": "Karim's",
+            "specialty": "Mughlai Cuisine",
+            "price_range": "₹400-800"
+          },
+          {
+            "name": "Paranthe Wali Gali",
+            "specialty": "Stuffed Paranthas",
+            "price_range": "₹100-300"
+          }
+        ]
+      }
+    ],
+    "cultural_insights": [
+      {
+        "city": "Jaipur",
+        "insights": [
+          "Known as the Pink City due to its distinctive pink-colored buildings",
+          "Part of the Golden Triangle tourist circuit",
+          "Famous for traditional handicrafts and jewelry",
+          "Rich Rajasthani cultural heritage"
+        ],
+        "etiquette": [
+          "Dress conservatively when visiting palaces and temples",
+          "Bargaining is expected in local markets",
+          "Respect photography restrictions at historical sites",
+          "Be respectful of local customs and traditions"
+        ]
+      },
+      {
+        "city": "Delhi",
+        "insights": [
+          "Capital city with rich Mughal and colonial history",
+          "Blend of ancient and modern architecture",
+          "Diverse cultural and linguistic communities",
+          "Political and commercial center of India"
+        ],
+        "etiquette": [
+          "Respect traffic rules and use pedestrian crossings",
+          "Be mindful of personal space in crowded areas",
+          "Dress appropriately for religious sites",
+          "Tip service staff appropriately"
+        ]
+      }
+    ],
+    "emergency_info": [
+      {
+        "city": "Jaipur",
+        "important_numbers": [
+          {
+            "service": "Police",
+            "number": "100"
+          },
+          {
+            "service": "Ambulance",
+            "number": "102"
+          },
+          {
+            "service": "Fire Brigade",
+            "number": "101"
+          },
+          {
+            "service": "Tourist Helpline",
+            "number": "1363"
+          }
+        ],
+        "hospitals": [
+          "Jaipur General Hospital",
+          "District Hospital Jaipur",
+          "Jaipur Medical Center"
+        ],
+        "embassies": [
+          "US Consulate: +91-11-2419-8000",
+          "British High Commission: +91-11-2419-2100"
+        ]
+      },
+      {
+        "city": "Delhi",
+        "important_numbers": [
+          {
+            "service": "Police",
+            "number": "100"
+          },
+          {
+            "service": "Ambulance",
+            "number": "102"
+          },
+          {
+            "service": "Fire Brigade",
+            "number": "101"
+          },
+          {
+            "service": "Tourist Helpline",
+            "number": "1363"
+          }
+        ],
+        "hospitals": [
+          "Delhi General Hospital",
+          "District Hospital Delhi",
+          "Delhi Medical Center"
+        ],
+        "embassies": [
+          "US Consulate: +91-11-2419-8000",
+          "British High Commission: +91-11-2419-2100"
+        ]
+      }
+    ]
+  }
+}
